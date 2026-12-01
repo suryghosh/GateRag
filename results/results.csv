@@ -1,0 +1,211 @@
+request_id,scenario,source,start_time,first_token_ms,total_ms,status,retries,tokens_in,tokens_out,retrieval_setting,answer_grade
+6fb07633,retrieval_eval,real,1794492322.6,295.94,1143.61,ok,0,1184,78,baseline_300_3,correct
+fe115fb5,retrieval_eval,real,1794492326.1,214.03,686.62,ok,0,933,55,baseline_300_3,correct
+105e9d92,retrieval_eval,real,1794492329.6,237.07,776.83,ok,0,1181,61,baseline_300_3,correct
+0503aef1,retrieval_eval,real,1794492333.1,244.48,1102.02,ok,0,1181,80,baseline_300_3,correct
+7ff7416c,retrieval_eval,real,1794492336.6,235.91,1037.42,ok,0,1179,70,baseline_300_3,correct
+9574b38b,retrieval_eval,real,1794492340.1,213.35,868.54,ok,0,1180,69,baseline_300_3,correct
+a1cf7853,retrieval_eval,real,1794492343.6,231.29,861.32,ok,0,1181,63,baseline_300_3,correct
+e5f8c56b,retrieval_eval,real,1794492347.1,249.52,868.11,ok,0,1181,55,baseline_300_3,correct
+ad901908,retrieval_eval,real,1794492350.6,209.25,838.42,ok,0,1181,61,baseline_300_3,correct
+730db4cd,retrieval_eval,real,1794492354.1,240.63,960.48,ok,0,1180,80,baseline_300_3,correct
+819ef183,retrieval_eval,real,1794492357.6,194.76,992.99,ok,0,1183,77,baseline_300_3,correct
+260adcc8,retrieval_eval,real,1794492361.1,235.54,996.49,ok,0,1181,68,baseline_300_3,correct
+1620e4ef,retrieval_eval,real,1794492364.6,44.25,46.25,ok,0,0,12,baseline_300_3,refused_correctly
+a757c4b3,retrieval_eval,real,1794492368.1,49.51,51.51,ok,0,0,12,baseline_300_3,refused_correctly
+11b8528f,retrieval_eval,real,1794492371.6,46.15,48.15,ok,0,0,12,baseline_300_3,refused_correctly
+18acbc52,retrieval_eval,real,1794492375.1,234.92,1096.85,ok,0,989,78,precision_150_5,correct
+76a50db2,retrieval_eval,real,1794492378.6,209.64,1041.54,ok,0,959,75,precision_150_5,correct
+7299f2b1,retrieval_eval,real,1794492382.1,214.43,785.76,ok,0,986,67,precision_150_5,correct
+ba8c28a6,retrieval_eval,real,1794492385.6,227.74,738.3,ok,0,986,58,precision_150_5,correct
+9ba91484,retrieval_eval,real,1794492389.1,221.57,781.55,ok,0,984,57,precision_150_5,correct
+362644b2,retrieval_eval,real,1794492392.6,237.69,889.71,ok,0,985,57,precision_150_5,correct
+87c4b334,retrieval_eval,real,1794492396.1,182.28,854.79,ok,0,986,74,precision_150_5,correct
+8ca5cac0,retrieval_eval,real,1794492399.6,212.81,892.0,ok,0,986,63,precision_150_5,correct
+bf1f1791,retrieval_eval,real,1794492403.1,213.18,780.0,ok,0,986,62,precision_150_5,correct
+34fd058e,retrieval_eval,real,1794492406.6,227.61,926.6,ok,0,985,67,precision_150_5,correct
+f4833bef,retrieval_eval,real,1794492410.1,207.63,908.6,ok,0,988,74,precision_150_5,correct
+02692109,retrieval_eval,real,1794492413.6,225.27,1085.73,ok,0,986,75,precision_150_5,correct
+4ca3c916,retrieval_eval,real,1794492417.1,46.08,48.08,ok,0,0,12,precision_150_5,refused_correctly
+368a5d1b,retrieval_eval,real,1794492420.6,46.23,48.23,ok,0,0,12,precision_150_5,refused_correctly
+20c3d702,retrieval_eval,real,1794492424.1,44.3,46.3,ok,0,0,12,precision_150_5,refused_correctly
+a91a5e26,retrieval_eval,real,1794492427.6,224.66,881.77,ok,0,1574,69,broad_600_2,correct
+d3601254,retrieval_eval,real,1794492431.1,214.87,887.7,ok,0,933,70,broad_600_2,correct
+e147b8bf,retrieval_eval,real,1794492434.6,226.69,1028.01,ok,0,1571,74,broad_600_2,correct
+bc9dd7eb,retrieval_eval,real,1794492438.1,199.93,1062.43,ok,0,1571,79,broad_600_2,correct
+0fd6ef72,retrieval_eval,real,1794492441.6,233.28,845.78,ok,0,1569,72,broad_600_2,correct
+3d943069,retrieval_eval,real,1794492445.1,197.34,1001.69,ok,0,1570,72,broad_600_2,correct
+ee85cf43,retrieval_eval,real,1794492448.6,229.8,894.93,ok,0,1571,72,broad_600_2,correct
+d81f0ffa,retrieval_eval,real,1794492452.1,216.11,896.77,ok,0,1571,73,broad_600_2,correct
+7804a29f,retrieval_eval,real,1794492455.6,48.15,50.15,ok,0,0,12,broad_600_2,refused_wrongly
+de29aaf3,retrieval_eval,real,1794492459.1,232.36,948.2,ok,0,1570,63,broad_600_2,correct
+1520da3b,retrieval_eval,real,1794492462.6,227.03,861.36,ok,0,1573,70,broad_600_2,correct
+32517699,retrieval_eval,real,1794492466.1,189.7,807.42,ok,0,1571,56,broad_600_2,correct
+fba2b22a,retrieval_eval,real,1794492469.6,50.15,52.15,ok,0,0,12,broad_600_2,refused_correctly
+cb074542,retrieval_eval,real,1794492473.1,52.02,54.02,ok,0,0,12,broad_600_2,refused_correctly
+3771354b,retrieval_eval,real,1794492476.6,50.28,52.28,ok,0,0,12,broad_600_2,refused_correctly
+71ba3b57,retrieval_eval,real,1794492480.1,224.65,926.68,ok,0,534,74,single_400_1,wrong
+8ccd3c3d,retrieval_eval,real,1794492483.6,199.31,882.85,ok,0,536,73,single_400_1,correct
+e06b5be5,retrieval_eval,real,1794492487.1,186.91,895.63,ok,0,531,73,single_400_1,correct
+cc646e1b,retrieval_eval,real,1794492490.6,41.51,43.51,ok,0,0,12,single_400_1,refused_wrongly
+5150244d,retrieval_eval,real,1794492494.1,213.9,861.27,ok,0,529,71,single_400_1,correct
+e6256a0c,retrieval_eval,real,1794492497.6,206.91,843.47,ok,0,530,72,single_400_1,correct
+96fabbf0,retrieval_eval,real,1794492501.1,190.87,849.86,ok,0,531,68,single_400_1,correct
+2289573f,retrieval_eval,real,1794492504.6,196.56,972.15,ok,0,531,76,single_400_1,correct
+74d27ba1,retrieval_eval,real,1794492508.1,201.62,870.78,ok,0,531,60,single_400_1,correct
+2fe2c36c,retrieval_eval,real,1794492511.6,224.27,879.84,ok,0,530,60,single_400_1,correct
+36cd79eb,retrieval_eval,real,1794492515.1,197.2,1011.33,ok,0,533,71,single_400_1,correct
+9315f28f,retrieval_eval,real,1794492518.6,226.13,718.54,ok,0,531,55,single_400_1,correct
+0ee146d0,retrieval_eval,real,1794492522.1,39.1,41.1,ok,0,0,12,single_400_1,refused_correctly
+fa24d31d,retrieval_eval,real,1794492525.6,38.9,40.9,ok,0,0,12,single_400_1,refused_correctly
+6ef3a8a7,retrieval_eval,real,1794492529.1,38.38,40.38,ok,0,0,12,single_400_1,refused_correctly
+b59d4f44,steady,real,1794496027.88,208.38,748.3,ok,0,694,55,baseline_300_3,correct
+e64d9476,steady,real,1794496030.88,166.81,763.96,ok,0,790,57,baseline_300_3,correct
+aed8cb3e,steady,real,1794496033.88,172.49,788.15,ok,0,652,64,baseline_300_3,correct
+691a57fa,steady,real,1794496036.88,166.97,817.34,ok,0,630,69,baseline_300_3,correct
+63efd205,steady,real,1794496039.88,173.81,729.26,ok,0,773,58,baseline_300_3,correct
+5c9f7dc3,steady,real,1794496042.88,177.68,694.27,ok,0,848,51,baseline_300_3,correct
+00a051e0,steady,real,1794496045.88,178.85,691.38,ok,0,797,53,baseline_300_3,correct
+d2faf79f,steady,real,1794496048.88,60.55,63.99,ok,0,0,12,baseline_300_3,refused_correctly
+5ecf3c17,steady,real,1794496051.88,192.24,756.5,ok,0,778,57,baseline_300_3,correct
+a6422b06,steady,real,1794496054.88,203.55,793.01,ok,0,668,61,baseline_300_3,correct
+36e4999e,steady,real,1794496057.88,181.34,807.68,ok,0,725,61,baseline_300_3,correct
+12b2dc42,steady,real,1794496060.88,200.66,910.98,ok,0,644,70,baseline_300_3,correct
+f7465074,steady,real,1794496063.88,175.4,700.48,ok,0,784,53,baseline_300_3,correct
+312b376c,steady,real,1794496066.88,197.8,703.85,ok,0,628,51,baseline_300_3,correct
+dd903ff9,steady,real,1794496069.88,209.29,864.86,ok,0,765,64,baseline_300_3,correct
+08303839,steady,real,1794496072.88,190.62,829.33,ok,0,767,72,baseline_300_3,correct
+44a84a8e,steady,real,1794496075.88,208.83,825.71,ok,0,706,60,baseline_300_3,correct
+d93e36ad,steady,real,1794496078.88,56.48,59.5,ok,0,0,12,baseline_300_3,refused_correctly
+2ef160cc,steady,real,1794496081.88,186.71,800.97,ok,0,669,69,baseline_300_3,correct
+bc426fbc,steady,real,1794496084.88,202.58,656.62,ok,0,838,51,baseline_300_3,correct
+0ef68ca3,burst,stand-in,1794496148.46,207.26,731.22,ok,0,661,50,baseline_300_3,correct
+7e1feb9f,burst,stand-in,1794496148.15,188.26,822.24,ok,0,742,60,baseline_300_3,correct
+ab212629,burst,stand-in,1794496149.37,240.14,779.93,ok,0,763,55,baseline_300_3,correct
+d807d225,burst,stand-in,1794496149.13,81.0,86.0,ok,0,0,12,baseline_300_3,refused_correctly
+edf7b7d2,burst,stand-in,1794496149.04,234.23,814.82,ok,0,815,53,baseline_300_3,correct
+ef20888f,burst,stand-in,1794496148.09,288.93,793.45,ok,0,772,50,baseline_300_3,correct
+c733d60f,burst,stand-in,1794496148.48,281.49,943.04,ok,0,814,63,baseline_300_3,correct
+206807b0,burst,stand-in,1794496148.61,295.08,819.78,ok,0,640,57,baseline_300_3,correct
+020e3d5e,burst,stand-in,1794496149.41,319.42,956.64,ok,0,677,58,baseline_300_3,correct
+4178b6a9,burst,stand-in,1794496149.59,287.71,802.36,ok,0,767,52,baseline_300_3,correct
+7c3c026d,burst,stand-in,1794496149.76,339.49,823.06,ok,0,733,51,baseline_300_3,correct
+a42520e4,burst,stand-in,1794496148.15,335.68,944.13,ok,0,847,57,baseline_300_3,correct
+0aeb992f,burst,stand-in,1794496148.32,189.0,194.0,ok,0,0,12,baseline_300_3,refused_correctly
+cabab7a2,burst,stand-in,1794496149.66,201.0,206.0,ok,0,0,12,baseline_300_3,refused_correctly
+69e18470,burst,stand-in,1794496148.41,388.13,854.3,ok,0,731,47,baseline_300_3,correct
+06d3d5d2,burst,stand-in,1794496148.66,408.95,958.08,ok,0,807,53,baseline_300_3,correct
+1fd7c717,burst,stand-in,1794496148.12,237.0,242.0,ok,0,0,12,baseline_300_3,refused_correctly
+bc6a083e,burst,stand-in,1794496149.52,249.0,254.0,ok,0,0,12,baseline_300_3,refused_correctly
+bc50c9a3,burst,stand-in,1794496148.13,410.14,909.39,ok,0,699,52,baseline_300_3,correct
+3f92ee2a,burst,stand-in,1794496148.58,408.55,980.14,ok,0,796,52,baseline_300_3,correct
+40df5375,burst,stand-in,1794496149.3,412.66,867.11,ok,0,812,45,baseline_300_3,correct
+c91ae483,burst,stand-in,1794496149.13,422.38,915.8,ok,0,661,45,baseline_300_3,correct
+644fd72b,burst,stand-in,1794496148.82,455.84,989.51,ok,0,732,58,baseline_300_3,correct
+23c9c8c5,burst,stand-in,1794496149.06,486.0,486.0,rate_limited,0,0,0,baseline_300_3,wrong
+b676de81,burst,stand-in,1794496148.59,333.0,338.0,ok,0,0,12,baseline_300_3,refused_correctly
+97ae0de7,sustained overload,stand-in,1794496327.88,222.46,789.46,ok,0,661,54,baseline_300_3,correct
+85bec612,sustained overload,stand-in,1794496328.13,248.78,868.28,ok,0,754,59,baseline_300_3,correct
+5774a3b7,sustained overload,stand-in,1794496328.38,287.63,844.13,ok,0,751,53,baseline_300_3,correct
+50f63a27,sustained overload,stand-in,1794496328.63,93.8,97.8,ok,0,0,12,baseline_300_3,refused_correctly
+08bc3b39,sustained overload,stand-in,1794496328.88,280.0,836.5,ok,0,655,53,baseline_300_3,correct
+a42b9fa8,sustained overload,stand-in,1794496329.13,329.95,949.45,ok,0,783,59,baseline_300_3,correct
+52dd6add,sustained overload,stand-in,1794496329.38,118.27,122.27,ok,0,0,12,baseline_300_3,refused_correctly
+e487e588,sustained overload,stand-in,1794496329.63,336.14,987.14,ok,0,653,62,baseline_300_3,correct
+78bcacb6,sustained overload,stand-in,1794496329.88,353.57,931.07,ok,0,675,55,baseline_300_3,correct
+3df45b9a,sustained overload,stand-in,1794496330.13,322.74,847.74,ok,0,723,50,baseline_300_3,correct
+dcf44753,sustained overload,stand-in,1794496330.38,414.09,414.09,rate_limited,0,0,0,baseline_300_3,wrong
+4562f254,sustained overload,stand-in,1794496330.63,454.44,454.44,rate_limited,0,0,0,baseline_300_3,wrong
+4b9ea2f9,sustained overload,stand-in,1794496330.88,187.22,191.22,ok,0,0,12,baseline_300_3,refused_correctly
+712edda8,sustained overload,stand-in,1794496331.13,435.69,435.69,rate_limited,1,0,0,baseline_300_3,wrong
+85ea3031,sustained overload,stand-in,1794496331.38,200.54,204.54,ok,0,0,12,baseline_300_3,refused_correctly
+b65b04b9,sustained overload,stand-in,1794496331.63,459.48,459.48,rate_limited,0,0,0,baseline_300_3,wrong
+f979376c,sustained overload,stand-in,1794496331.88,467.74,467.74,rate_limited,0,0,0,baseline_300_3,wrong
+819be297,sustained overload,stand-in,1794496332.13,234.3,238.3,ok,0,0,12,baseline_300_3,refused_correctly
+3b368ed4,sustained overload,stand-in,1794496332.38,518.7,518.7,rate_limited,1,0,0,baseline_300_3,wrong
+d741c1aa,sustained overload,stand-in,1794496332.63,553.98,553.98,rate_limited,0,0,0,baseline_300_3,wrong
+2e369f49,sustained overload,stand-in,1794496332.88,578.42,578.42,rate_limited,0,0,0,baseline_300_3,wrong
+10ce714c,sustained overload,stand-in,1794496333.13,545.71,545.71,rate_limited,0,0,0,baseline_300_3,wrong
+94092ef9,sustained overload,stand-in,1794496333.38,570.53,570.53,rate_limited,1,0,0,baseline_300_3,wrong
+2b4a72e2,sustained overload,stand-in,1794496333.63,627.58,627.58,rate_limited,2,0,0,baseline_300_3,wrong
+1d9faa8b,sustained overload,stand-in,1794496333.88,624.31,624.31,rate_limited,1,0,0,baseline_300_3,wrong
+899f04e9,sustained overload,stand-in,1794496334.13,600.41,600.41,rate_limited,0,0,0,baseline_300_3,wrong
+f05c231f,sustained overload,stand-in,1794496334.38,613.81,613.81,rate_limited,1,0,0,baseline_300_3,wrong
+6a6e3acd,sustained overload,stand-in,1794496334.63,691.43,691.43,rate_limited,0,0,0,baseline_300_3,wrong
+7d6aa7a9,sustained overload,stand-in,1794496334.88,658.74,658.74,rate_limited,1,0,0,baseline_300_3,wrong
+dec0a928,sustained overload,stand-in,1794496335.13,659.13,659.13,rate_limited,1,0,0,baseline_300_3,wrong
+3e8dda88,sustained overload,stand-in,1794496335.38,731.94,731.94,rate_limited,1,0,0,baseline_300_3,wrong
+eac198bb,sustained overload,stand-in,1794496335.63,721.04,721.04,rate_limited,1,0,0,baseline_300_3,wrong
+6f9a7f22,sustained overload,stand-in,1794496335.88,747.07,747.07,rate_limited,0,0,0,baseline_300_3,wrong
+5c302f72,sustained overload,stand-in,1794496336.13,734.45,734.45,rate_limited,1,0,0,baseline_300_3,wrong
+b24976f8,sustained overload,stand-in,1794496336.38,733.85,733.85,rate_limited,1,0,0,baseline_300_3,wrong
+d0ba7375,sustained overload,stand-in,1794496336.63,760.82,760.82,rate_limited,1,0,0,baseline_300_3,wrong
+ba30a577,sustained overload,stand-in,1794496336.88,761.37,761.37,rate_limited,0,0,0,baseline_300_3,wrong
+77c473a3,sustained overload,stand-in,1794496337.13,784.74,784.74,rate_limited,1,0,0,baseline_300_3,wrong
+b4d7f939,sustained overload,stand-in,1794496337.38,809.49,809.49,rate_limited,2,0,0,baseline_300_3,wrong
+b87fd759,sustained overload,stand-in,1794496337.63,862.24,862.24,rate_limited,0,0,0,baseline_300_3,wrong
+2bc7b54b,sustained overload,stand-in,1794496337.88,854.49,854.49,rate_limited,2,0,0,baseline_300_3,wrong
+6b354194,sustained overload,stand-in,1794496338.13,860.81,860.81,rate_limited,2,0,0,baseline_300_3,wrong
+ce28bb43,sustained overload,stand-in,1794496338.38,907.91,907.91,rate_limited,2,0,0,baseline_300_3,wrong
+582e82fd,sustained overload,stand-in,1794496338.63,905.84,905.84,rate_limited,2,0,0,baseline_300_3,wrong
+0a332595,sustained overload,stand-in,1794496338.88,881.05,881.05,rate_limited,1,0,0,baseline_300_3,wrong
+9e0ff5ac,sustained overload,stand-in,1794496339.13,906.79,906.79,rate_limited,2,0,0,baseline_300_3,wrong
+e52fe95d,sustained overload,stand-in,1794496339.38,959.63,959.63,rate_limited,1,0,0,baseline_300_3,wrong
+51e67b0e,sustained overload,stand-in,1794496339.63,931.22,931.22,rate_limited,2,0,0,baseline_300_3,wrong
+d28259c2,sustained overload,stand-in,1794496339.88,989.78,989.78,rate_limited,2,0,0,baseline_300_3,wrong
+ee0132c2,sustained overload,stand-in,1794496340.13,962.29,962.29,rate_limited,0,0,0,baseline_300_3,wrong
+2a2e4213,sustained overload,stand-in,1794496340.38,992.46,992.46,rate_limited,2,0,0,baseline_300_3,wrong
+19d70a20,sustained overload,stand-in,1794496340.63,1041.07,1041.07,rate_limited,1,0,0,baseline_300_3,wrong
+295b8be3,sustained overload,stand-in,1794496340.88,1065.22,1065.22,rate_limited,1,0,0,baseline_300_3,wrong
+6cbfed26,sustained overload,stand-in,1794496341.13,1049.92,1049.92,rate_limited,1,0,0,baseline_300_3,wrong
+b036e695,sustained overload,stand-in,1794496341.38,1072.99,1072.99,rate_limited,1,0,0,baseline_300_3,wrong
+b821aa55,sustained overload,stand-in,1794496341.63,1083.15,1083.15,rate_limited,0,0,0,baseline_300_3,wrong
+30a80716,sustained overload,stand-in,1794496341.88,1122.63,1122.63,rate_limited,2,0,0,baseline_300_3,wrong
+228c203a,sustained overload,stand-in,1794496342.13,1122.11,1122.11,rate_limited,2,0,0,baseline_300_3,wrong
+78453afe,sustained overload,stand-in,1794496342.38,1095.0,1095.0,rate_limited,2,0,0,baseline_300_3,wrong
+bca1e3af,sustained overload,stand-in,1794496342.63,1121.85,1121.85,rate_limited,0,0,0,baseline_300_3,wrong
+8b3ac8bc,per-minute limit halved,stand-in,1794496627.88,45.13,49.13,ok,0,0,12,baseline_300_3,refused_correctly
+4eced5cd,per-minute limit halved,stand-in,1794496629.08,218.77,788.77,ok,0,719,57,baseline_300_3,correct
+8dd50fd7,per-minute limit halved,stand-in,1794496630.28,221.3,791.3,ok,0,791,57,baseline_300_3,correct
+c412c0f3,per-minute limit halved,stand-in,1794496631.48,246.74,826.74,ok,0,643,58,baseline_300_3,correct
+b0d75e93,per-minute limit halved,stand-in,1794496632.68,247.18,807.18,ok,0,677,56,baseline_300_3,correct
+18251a46,per-minute limit halved,stand-in,1794496633.88,78.67,82.67,ok,0,0,12,baseline_300_3,refused_correctly
+811e4ca8,per-minute limit halved,stand-in,1794496635.08,239.83,239.83,rate_limited,1,0,0,baseline_300_3,wrong
+9a898ba6,per-minute limit halved,stand-in,1794496636.28,267.69,267.69,rate_limited,1,0,0,baseline_300_3,wrong
+a30947eb,per-minute limit halved,stand-in,1794496637.48,286.76,286.76,rate_limited,0,0,0,baseline_300_3,wrong
+6675047e,per-minute limit halved,stand-in,1794496638.68,103.71,107.71,ok,0,0,12,baseline_300_3,refused_correctly
+2b9aa34c,per-minute limit halved,stand-in,1794496639.88,125.99,129.99,ok,0,0,12,baseline_300_3,refused_correctly
+3dfea60a,per-minute limit halved,stand-in,1794496641.08,321.36,321.36,rate_limited,1,0,0,baseline_300_3,wrong
+24e5e41c,per-minute limit halved,stand-in,1794496642.28,333.28,333.28,rate_limited,0,0,0,baseline_300_3,wrong
+11814e3a,per-minute limit halved,stand-in,1794496643.48,319.32,319.32,rate_limited,0,0,0,baseline_300_3,wrong
+486a9204,per-minute limit halved,stand-in,1794496644.68,319.64,319.64,rate_limited,1,0,0,baseline_300_3,wrong
+5cc7e4a9,per-minute limit halved,stand-in,1794496645.88,315.05,315.05,rate_limited,0,0,0,baseline_300_3,wrong
+2483e198,per-minute limit halved,stand-in,1794496647.08,323.58,323.58,rate_limited,1,0,0,baseline_300_3,wrong
+b3a326a7,per-minute limit halved,stand-in,1794496648.28,337.27,337.27,rate_limited,0,0,0,baseline_300_3,wrong
+a305ebc4,per-minute limit halved,stand-in,1794496649.48,346.82,346.82,rate_limited,0,0,0,baseline_300_3,wrong
+fbc60412,per-minute limit halved,stand-in,1794496650.68,338.34,338.34,rate_limited,1,0,0,baseline_300_3,wrong
+9dfb258a,per-minute limit halved,stand-in,1794496651.88,371.57,371.57,rate_limited,0,0,0,baseline_300_3,wrong
+312db7f1,per-minute limit halved,stand-in,1794496653.08,401.75,401.75,rate_limited,1,0,0,baseline_300_3,wrong
+dcaef035,per-minute limit halved,stand-in,1794496654.28,366.09,366.09,rate_limited,1,0,0,baseline_300_3,wrong
+f06904c2,per-minute limit halved,stand-in,1794496655.48,365.54,365.54,rate_limited,0,0,0,baseline_300_3,wrong
+2d2fe957,per-minute limit halved,stand-in,1794496656.68,375.26,375.26,rate_limited,1,0,0,baseline_300_3,wrong
+bae8643c,daily budget exhausted,stand-in,1794496927.88,13.47,14.99,rate_limited,0,0,0,baseline_300_3,wrong
+2293ff1d,daily budget exhausted,stand-in,1794496929.38,15.87,16.88,rate_limited,0,0,0,baseline_300_3,wrong
+a777b914,daily budget exhausted,stand-in,1794496930.88,13.7,16.68,rate_limited,0,0,0,baseline_300_3,wrong
+3f41143a,daily budget exhausted,stand-in,1794496932.38,13.79,15.21,rate_limited,0,0,0,baseline_300_3,wrong
+7d44d384,daily budget exhausted,stand-in,1794496933.88,10.24,12.65,rate_limited,0,0,0,baseline_300_3,wrong
+07001ef7,daily budget exhausted,stand-in,1794496935.38,11.03,12.91,rate_limited,0,0,0,baseline_300_3,wrong
+727182c1,daily budget exhausted,stand-in,1794496936.88,13.13,15.58,rate_limited,0,0,0,baseline_300_3,wrong
+c0219fbe,daily budget exhausted,stand-in,1794496938.38,13.59,15.94,rate_limited,0,0,0,baseline_300_3,wrong
+76e17550,daily budget exhausted,stand-in,1794496939.88,13.74,16.14,rate_limited,0,0,0,baseline_300_3,wrong
+82936a2c,daily budget exhausted,stand-in,1794496941.38,9.0,11.68,rate_limited,0,0,0,baseline_300_3,wrong
+aad3e108,daily budget exhausted,stand-in,1794496942.88,10.56,13.26,rate_limited,0,0,0,baseline_300_3,wrong
+8dea3fa8,daily budget exhausted,stand-in,1794496944.38,15.09,17.29,rate_limited,0,0,0,baseline_300_3,wrong
+a5a8c520,daily budget exhausted,stand-in,1794496945.88,10.77,12.65,rate_limited,0,0,0,baseline_300_3,wrong
+3b11cadb,daily budget exhausted,stand-in,1794496947.38,9.97,11.62,rate_limited,0,0,0,baseline_300_3,wrong
+b91762ca,daily budget exhausted,stand-in,1794496948.88,15.8,17.79,rate_limited,0,0,0,baseline_300_3,wrong
+aa9f36dc,daily budget exhausted,stand-in,1794496950.38,8.41,11.38,rate_limited,0,0,0,baseline_300_3,wrong
+46951492,daily budget exhausted,stand-in,1794496951.88,14.55,17.02,rate_limited,0,0,0,baseline_300_3,wrong
+3d6a7b8d,daily budget exhausted,stand-in,1794496953.38,15.22,16.73,rate_limited,0,0,0,baseline_300_3,wrong
+8a370e1f,daily budget exhausted,stand-in,1794496954.88,9.9,11.39,rate_limited,0,0,0,baseline_300_3,wrong
+b6d43d9e,daily budget exhausted,stand-in,1794496956.38,10.99,12.36,rate_limited,0,0,0,baseline_300_3,wrong
